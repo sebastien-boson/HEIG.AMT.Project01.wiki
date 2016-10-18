@@ -1,0 +1,1 @@
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/1cfd7fc92cac8ae82514#?env%5BAMT-2016-local-wildfly-Project01%5D=W3sia2V5IjoiVVJMX1BSRUZJWCIsInZhbHVlIjoiaHR0cDovL2xvY2FsaG9zdDo5MDkwL1Byb2plY3QwMSIsInR5cGUiOiJ0ZXh0IiwiZW5hYmxlZCI6dHJ1ZX1d)

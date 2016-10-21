@@ -30,13 +30,15 @@ If the request is correct and no error has occurred, you will receive the inform
 
 # POST
 
+## Create a new user
+
 If you want to create a new user in the database, you have to do the following request with a header **Content-Type** that contains **application/json** to specify that you will send information in a JSON format:
 
 ```
 POST URL_PREFIX/api/users
 ```
 
-You must also have the following parameters in the body of your request, have a value for the two parameters **userName** and **password** and have not too long contents for all parameters (max 60 characters):
+You must also have the following parameters in the body of your request, have a value for the two parameters **userName** and **password** and have not too long contents for all parameters (max **60** characters):
 
 ```
 Content-Type: application/json
@@ -48,4 +50,28 @@ Content-Type: application/json
 }
 ```
 
-If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **200 OK**). Otherwise if the given parameters are incorrect (one or several parameters are missing, userName or/and password parameter(s) are empty or one or several parameter's content are too long
+If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **200 OK**). Otherwise if the given parameters are incorrect (one or several parameters are missing, **userName** or/and **password** parameter(s) are empty or one or several parameter's contents are too long), you will receive a HTTP status code **400 Bad Request**. If the user that you want to create already exists in the database (already the same given user name), you will receive a HTTP status code **409 Conflict**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
+
+# PUT
+
+## Update the information about an user (with a full update)
+
+If you want to update all the information about a specific user in the database with his id, you have to do the following request with a header **Content-Type** that contains **application/json** to specify that you will send information in a JSON format:
+
+```
+PUT URL_PREFIX/api/users/{id}
+```
+
+You must also have the following parameters in the body of your request, have a value for the two parameters **userName** and **password** and have not too long contents for all parameters (max **60** characters):
+
+```
+Content-Type: application/json
+{
+    "lastName": "{lastName}",
+    "firstname": "{firstName}",
+    "userName": "{userName}",
+    "password": "{password}"
+}
+```
+
+If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **200 OK**). Otherwise if the specified id (user) doesn't exist in the database, you will receive a HTTP status code **404 Not Found**. If the given parameters are incorrect (one or several parameters are missing, **userName** or/and **password** parameter(s) are empty or one or several parameter's contents are too long), you will receive a HTTP status code **400 Bad Request**. If the new given user name already exists for an other user in the database, you will receive a HTTP status code **409 Conflict**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.

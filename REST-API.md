@@ -1,4 +1,4 @@
-Here you will find the description of all HTTP request patterns that the REST API accepts. In all of the following requests **URL_PREFIX** corresponds to **http://localhost:9090/Project01**.
+Here you will find the description of all HTTP request patterns that the REST API of the Java EE application accepts. In all of the following requests **URL_PREFIX** corresponds to **http://localhost:9090/Project01**.
 
 # GET
 

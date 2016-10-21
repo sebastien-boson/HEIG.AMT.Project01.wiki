@@ -1,8 +1,16 @@
-Here you will find the description of all HTTP request patterns that the REST API of the Java EE application accepts. In all of the following requests **URL_PREFIX** corresponds to **http://localhost:9090/Project01**.
+# Postman script
 
-# GET
+If you want to test the REST API with a Postman script, you just have to click the button below to import all the HTTP requests in your Postman application.
 
-## Get all the users
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/1cfd7fc92cac8ae82514)
+
+# Description of the RES API
+
+Below you will find the description of all HTTP request patterns that the REST API of the Java EE application accepts. In all of the following requests **URL_PREFIX** corresponds to **http://localhost:9090/Project01**.
+
+## GET
+
+### Get all the users
 
 If you want to retrieve a list of all the users in the database (information about), you have to do the following request:
 
@@ -18,7 +26,7 @@ GET URL_PREFIX/api/users?byName={lastName}
 
 If the request is correct and no error has occurred, you will receive the list of users in a JSON format (with the HTTP status code **200 OK**). Otherwise you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side. It is important to notice that you can receive an empty JSON object that indicates that the database has no user at all or nobody has the given last name in parameter.
 
-## Get a specific user
+### Get a specific user
 
 If you want to retrieve information about a specific user in the database with his id, you have to do the following request:
 
@@ -28,9 +36,9 @@ GET URL_PREFIX/api/users/{id}
 
 If the request is correct and no error has occurred, you will receive the information about the specified user (id) in a JSON format (with the HTTP status code **200 OK**). Otherwise if the given id (user) doesn't exit, you will receive a HTTP status code **404 Not Found** that indicates the server can't find the specified id. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
 
-# POST
+## POST
 
-## Create a new user
+### Create a new user
 
 If you want to create a new user in the database, you have to do the following request with a header **Content-Type** that contains **application/json** to specify that you will send information in a JSON format:
 
@@ -52,9 +60,9 @@ Content-Type: application/json
 
 If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **200 OK**). Otherwise if the given parameters are incorrect (one or several parameters are missing, **userName** or/and **password** parameter(s) are empty or one or several parameter's contents are too long), you will receive a HTTP status code **400 Bad Request**. If the user that you want to create already exists in the database (already the same given user name), you will receive a HTTP status code **409 Conflict**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
 
-# PUT
+## PUT
 
-## Update the information about an user (with a full update)
+### Update the information about an user (with a full update)
 
 If you want to update all the information about a specific user in the database with his id, you have to do the following request with a header **Content-Type** that contains **application/json** to specify that you will send information in a JSON format:
 
@@ -76,9 +84,9 @@ Content-Type: application/json
 
 If the request is correct and no error has occurred, you will just receive a HTTP status code **200 OK**. Otherwise if the specified id (user) doesn't exist in the database, you will receive a HTTP status code **404 Not Found**. If the given parameters are incorrect (one or several parameters are missing, **userName** or/and **password** parameter(s) are empty or one or several parameter's contents are too long), you will receive a HTTP status code **400 Bad Request**. If the new given user name already exists for an other user in the database, you will receive a HTTP status code **409 Conflict**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
 
-# DELETE
+## DELETE
 
-## Delete an user
+### Delete an user
 
 If you want to delete a specific user in the database with his id, you have to do the following request:
 

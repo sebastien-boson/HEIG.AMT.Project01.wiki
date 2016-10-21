@@ -18,9 +18,9 @@ GET URL_PREFIX/api/users?byName={lastName}
 
 If the request is correct and no error has occurred, you will receive the list of users in a JSON format (with the HTTP status code **200 OK**). Otherwise you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side. It is important to notice that you can receive an empty JSON object that indicates that the database has no user at all or nobody has the given last name in parameter.
 
-## Get a specific user with his corresponding id in the database
+## Get a specific user
 
-If you want to retrieve information about a specific user, you have to do the following request:
+If you want to retrieve information about a specific user in the database with his id, you have to do the following request:
 
 ```
 GET URL_PREFIX/api/users/{id}
@@ -74,4 +74,16 @@ Content-Type: application/json
 }
 ```
 
-If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **200 OK**). Otherwise if the specified id (user) doesn't exist in the database, you will receive a HTTP status code **404 Not Found**. If the given parameters are incorrect (one or several parameters are missing, **userName** or/and **password** parameter(s) are empty or one or several parameter's contents are too long), you will receive a HTTP status code **400 Bad Request**. If the new given user name already exists for an other user in the database, you will receive a HTTP status code **409 Conflict**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
+If the request is correct and no error has occurred, you will just receive a HTTP status code **200 OK**. Otherwise if the specified id (user) doesn't exist in the database, you will receive a HTTP status code **404 Not Found**. If the given parameters are incorrect (one or several parameters are missing, **userName** or/and **password** parameter(s) are empty or one or several parameter's contents are too long), you will receive a HTTP status code **400 Bad Request**. If the new given user name already exists for an other user in the database, you will receive a HTTP status code **409 Conflict**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
+
+# DELETE
+
+## Delete an user
+
+If you want to delete a specific user in the database with his id, you have to do the following request:
+
+```
+DELETE URL_PREFIX/api/users/{id}
+```
+
+If the request is correct and no error has occurred, you will just receive a HTTP status code **200 OK**. Otherwise if the specified id (user) doesn't exist in the database, you will receive a HTTP status code **404 Not Found**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.

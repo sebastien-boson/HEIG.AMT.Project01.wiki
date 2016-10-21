@@ -36,7 +36,7 @@ If you want to create a new user in the database, you have to do the following r
 POST URL_PREFIX/api/users
 ```
 
-You must also have the following parameters in the body of your request and the two parameters **userName** and **password** can't be empty:
+You must also have the following parameters in the body of your request, have a value for the two parameters **userName** and **password** and have not too long contents for all parameters (max 60 characters):
 
 ```
 Content-Type: application/json
@@ -48,5 +48,4 @@ Content-Type: application/json
 }
 ```
 
-
-If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **200 OK**). Otherwise if the given id (user) doesn't exit, you will receive a HTTP status code **404 Not Found** that indicates the server can't find the specified id. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
+If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **200 OK**). Otherwise if the given parameters are incorrect (one or several parameters are missing, userName or/and password parameter(s) are empty or one or several parameter's content are too long

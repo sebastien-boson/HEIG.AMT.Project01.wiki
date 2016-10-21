@@ -4,7 +4,7 @@ If you want to test the REST API with a Postman script, you just have to click t
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/1cfd7fc92cac8ae82514)
 
-# Description of the RES API
+# Description of the REST API
 
 Below you will find the description of all HTTP request patterns that the REST API of the Java EE application accepts. In all of the following requests **URL_PREFIX** corresponds to **http://localhost:9090/Project01**.
 

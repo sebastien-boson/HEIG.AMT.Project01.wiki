@@ -10,7 +10,7 @@ If you need more information about this procedure, you can go to [Postman Docs](
 
 # Description of the REST API
 
-Below you will find the description of all HTTP request patterns that the REST API of the Java EE application accepts. In all of the following requests **URL_PREFIX** corresponds to **http://localhost:9090/Project01**.
+Below you will find the description of all HTTP request patterns that the REST API of the Java EE application accepts. In all of the following requests **URL_PREFIX** corresponds to **http://localhost:9090/Project01** according to the previous presented Postman configuration (variable with key/value).
 
 ## GET
 

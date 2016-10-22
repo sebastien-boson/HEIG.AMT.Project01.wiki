@@ -34,7 +34,7 @@ If you want to retrieve information about a specific user in the database with h
 GET URL_PREFIX/api/users/{id}
 ```
 
-If the request is correct and no error has occurred, you will receive the information about the specified user (id) in a JSON format (with the HTTP status code **200 OK**). Otherwise if the given id (user) doesn't exit, you will receive a HTTP status code **404 Not Found** that indicates the server can't find the specified id. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
+If the request is correct and no error has occurred, you will receive the information about the specified user (id) in a JSON format (with the HTTP status code **200 OK**). Otherwise if the given id (user) doesn't exit, you will receive a HTTP status code **404 Not Found**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
 
 ## POST
 

@@ -1,8 +1,10 @@
 # Postman script
 
-If you want to test the REST API with a Postman script, you just have to click the button below to import all the HTTP requests in your Postman application.
+If you want to test the REST API with a Postman script, you have to click the button below to import all the HTTP requests in your Postman application.
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/1cfd7fc92cac8ae82514)
+
+You must also set up a new environment and add a new variable in this environment. To do that go to **Manage Environments** in the menu represented by a cogwheel (at the top right). Now click the button **Add** and enter **AMT-2016-local-wildfly-Project01** for the new Environment Name (you can also specify an other name). In the same time you must add a new variable by enter a key/value association. Enter for the key **URL_PREFIX** and for the value **http://localhost:9090/Project01**. When you have finished, press the button **Add**. Now you can close the window and go back to the main application. At the end ensure that the new environment is active by selecting it the drop down menu (at the top right).
 
 # Description of the REST API
 

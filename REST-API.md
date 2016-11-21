@@ -62,7 +62,7 @@ Content-Type: application/json
 }
 ```
 
-If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **200 OK**). Otherwise if the given parameters are incorrect (one or several parameters are missing, **userName** or/and **password** parameter(s) are empty or one or several parameter's contents are too long), you will receive a HTTP status code **400 Bad Request**. If the user that you want to create already exists in the database (already the same given user name), you will receive a HTTP status code **409 Conflict**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
+If the request is correct and no error has occurred, you will receive the new resource URL in the response's header **Location** (with the HTTP status code **201 CREATED**). Otherwise if the given parameters are incorrect (one or several parameters are missing, **userName** or/and **password** parameter(s) are empty or one or several parameter's contents are too long), you will receive a HTTP status code **400 Bad Request**. If the user that you want to create already exists in the database (already the same given user name), you will receive a HTTP status code **409 Conflict**. In other error cases you will receive a HTTP status code **500 Internal Server Error** that indicates an error server side.
 
 ## PUT
 

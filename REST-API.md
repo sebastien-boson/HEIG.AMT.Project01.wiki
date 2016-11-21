@@ -56,7 +56,7 @@ You must also have the following parameters in the body of your request, have a 
 Content-Type: application/json
 {
     "lastName": "{lastName}",
-    "firstname": "{firstName}",
+    "firstName": "{firstName}",
     "userName": "{userName}",
     "password": "{password}"
 }
